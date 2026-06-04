@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portafolio- Edgar Yael</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Fuente pixel retro -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #008080; /* Fondo clásico Win95 */
+      font-family: 'Press Start 2P', monospace;
+      font-size: 12px;
+      color: #000;
+    }
+
+    /* Contenedor general para tres ventanas */
+    .contenedor {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 30px;
+      width: 95%;
+      max-width: 1600px;
+      margin: 60px auto;
+    }
+
+    .ventana {
+      flex: 1 1 900px;
+      min-width: 600px;
+      background: #c0c0c0;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: 4px 4px 0 #000;
+    }
+
+    .barra-titulo {
+      background: #000080;
+      color: white;
+      padding: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .buttons button {
+      width: 18px;
+      height: 18px;
+      border: none;
+      background: #c0c0c0;
+      border-top: 2px solid #fff;
+      border-left: 2px solid #fff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      cursor: pointer;
+      font-family: 'Press Start 2P', monospace;
+      font-size: 10px;
+      line-height: 10px;
+      color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    h1, h2 {
+      font-size: 14px;
+      margin-bottom: 10px;
+      margin-top: 30px;
+    }
+
+    p, li {
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-left: 20px;
+      list-style: none;
+      padding: 0;
+    }
+
+    /*Cuadro para poner la foto*/
+    .foto {
+      width: 150px;
+      height: 180px;
+      background: #808080;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    /*ajusta la foto para que no se deforme :D*/
+    .foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* PONER AZUL LOS LINKS */
+    a {
+      color: #0000ee;
+      text-decoration: underline;
+    }
+
+    /*botones para el cv*/
+    .boton-cv {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 12px;
+      background: #c0c0c0;
+      color: #000;
+      text-decoration: none;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: 2px 2px 0 #000;
+      font-size: 12px;
+    }
+
+    .boton-cv:hover {
+      background: #d8d8d8;
+    }
+
+    /* Columna derecha con contacto y CV */
+    .columna-derecha {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .ventana-secundaria, .ventana-cv {
+      width: 350px;
+      background: #c0c0c0;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: 4px 4px 0 #000;
+    }
+
+    .barra-titulo-secundaria {
+      background: #000080;
+      color: white;
+      padding: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .contenido-secundario {
+      padding: 10px;
+    }
+
+    /* Responsivo para móviles */
+    @media (max-width: 768px) {
+      .contenedor {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .ventana, .ventana-secundaria, .ventana-cv {
+        width: 95%;
+        min-width: auto;
+      }
+
+      body {
+        font-size: 10px;
+      }
+
+      .boton-cv {
+        font-size: 10px;
+        padding: 5px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+
+    <!-- Ventana principal -->
+    <div class="ventana">
+      <div class="barra-titulo">
+        <span>PORTAFOLIO</span>
+        <div class="buttons">
+          <button>_</button>
+          <button>❐</button>
+          <button>X</button>
+        </div>
+      </div>
+
+      <div class="content">
+
+        <div class="foto">
+          <img src="documentos/foto.jpg" alt="buscar boto we, aca bien">
+        </div>
+
+        <h1>EDGAR YAEL COLIN SANCHEZ</h1>
+
+
+        <p><strong>Ingeniero en Redes Inteligentes y Ciberseguridad</strong></p>
+        <p><strong>Técnico Superior Universitario en Infraestructura de Redes Digitales</strong></p>
+        <p>Enfoque en redes, ciberseguridad y sistemas Linux</p>
+
+
+        <h2>Sobre mí</h2>
+        <p>
+          Me apasiona entender cómo funciona una red desde dentro: su arquitectura y su seguridad. 
+          He participado en proyectos de red a nivel institucional, documentando, analizando y optimizando entornos reales. 
+          Busco siempre aprender, mejorar y dejar cada sistema más sólido de lo que lo encontré.
+        </p>
+
+        <h2>Certificaciones</h2>
+        <ul>
+          <li><a href="documentos/CCNA-_Introduction_to_Networks_certificate_al222211411-gmail-com_c5c955b7-6716-4f24-b0c1-847de9b8d735.pdf" target="_blank">>CCNA: Introduction to Networks</a></li>
+          <li><a href="documentos/CCNA-_Switching-_Routing-_and_Wireless_Essentials_certificate_al222211411-gmail-com_1b346115-2216-46b8-a276-2a857a3b7fd2.pdf" target="_blank">>CCNA: Switching, Routing and Wireless Essentials</a></li>
+          <li><a href="documentos/CCNA-_Enterprise_Networking-_Security-_and_Automation_certificate_al222211411-gmail-com_58c1dc26-38f2-4e91-a7fd-35c639d5b9a2.pdf" target="_blank">>CCNA: Enterprise Networking, Security & Automation</a></li>
+          <li><a href="documentos/Introduction_to_Cybersecurity_certificate_al222211411-gmail-com_0664d66f-25b1-445e-b319-785b3783c652.pdf" target="_blank">>Introduction to Cybersecurity</a></li>
+          <li><a href="documentos/Getting_Started_with_Cisco_Packet_Tracer_certificate_al222211411-gmail-com_25eeec93-0019-4806-ba79-85aa6f94ac63.pdf" target="_blank">>Introducción a Cisco Packet Tracer</a></li>
+          <li><a href="documentos/Partner-_NDG_Linux_Essentials_certificate_al222211411-gmail-com_9b8f6fc4-b9d4-4dcd-952f-a7a2b81166aa.pdf" target="_blank">>NDG Linux Essentials</a></li>
+          <li><a href="documentos/Exploring_Networking_with_Cisco_Packet_Tracer_certificate_al222211411-gmail-com_afd2b290-b20c-4432-b2ff-0c7c77bb5e8a.pdf" target="_blank">>Exploring Networking with Packet Tracer</a></li>
+          <li><a href="documentos/Exploring_IoT_with_Cisco_Packet_Tracer_certificate_al222211411-gmail-com_87b31f95-bc9a-46cc-aa53-adeb71ea0d64.pdf" target="_blank">>Exploring IoT with Cisco Packet Tracer</a></li>
+        </ul>
+
+        <h2>Proyectos</h2>
+        <ul>
+          <li>>Modernización de red en entorno gubernamental (diagnóstico, implementación, documentación, monitoreo, Cisco/Fortinet).</li>
+          <li>>Implementación de servidor Nagios en entorno gubernamental basado en Linux.</li>
+          <li>>Simulaciones de topologías con VLANs, routing y pruebas de conectividad.</li>
+          <li>>Sistema para graficar residuos de botellas y generar análisis operativos para producción.</li>
+        </ul>
+
+      </div>
+    </div>
+
+    <!-- Columna derecha con contacto y CV -->
+    <div class="columna-derecha">
+
+      <!-- Ventana secundaria (Contacto) -->
+      <div class="ventana-secundaria">
+        <div class="barra-titulo-secundaria">
+          <span>Contacto</span>
+          <div class="buttons">
+            <button>_</button>
+            <button>❐</button>
+            <button>X</button>
+          </div>
+        </div>
+        <div class="contenido-secundario">
+          <p>Correo: <a href="mailto:gyayael@gmail.com">gyayael@gmail.com</a></p>
+          <p>Telefono: 720 132 6096</p>
+          <p>Inglés: Nivel B1</p>
+        </div>
+      </div>
+
+      <!-- Ventana para visualizar CV -->
+      <div class="ventana-cv">
+        <div class="barra-titulo-secundaria">
+          <span>Visualizar CV</span>
+          <div class="buttons">
+            <button>_</button>
+            <button>❐</button>
+            <button>X</button>
+          </div>
+        </div>
+        <div class="contenido-secundario">
+          <p>Puedes ver o descargar mi CV aquí:</p>
+          <a class="boton-cv" href="documentos/CV-COLIN_SANCHEZ_EDGAR_YAEL_2026-04.pdf" target="_blank">Ver CV</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
